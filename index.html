@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forscherwelt · 50 schlaue Köpfe</title>
+<link rel="stylesheet" href="style.css">
+<header>
+<div class="hero">
+<div class="brand"><svg viewBox="0 0 64 64" width="46" aria-hidden="true"><circle cx="32" cy="32" r="20" fill="#ffbb55"/><path d="M17 20Q31 10 46 25" stroke="#ffe59a" stroke-width="6" fill="none"/><ellipse cx="32" cy="32" rx="31" ry="8" transform="rotate(-25 32 32)" fill="none" stroke="#fff4cc" stroke-width="4"/></svg>Forscherwelt</div>
+<button id="random"><span>⚄</span> Überrasch mich!</button>
+<h1>50 schlaue <em>Köpfe</em></h1>
+<p>Tippe auf ein Bild und hör dir die Geschichte an!</p>
+<svg class="rocket" viewBox="0 0 300 180" aria-hidden="true">
+<path d="M4 175Q145 170 182 88" stroke="#96d7ff" stroke-width="3" stroke-dasharray="6 10" fill="none"/>
+<g transform="translate(200 80) rotate(43)">
+<path fill="#ffbc46" d="M-17 42Q-23 64 0 95Q25 63 17 42"/><path fill="#fff49c" d="M-9 42Q-12 64 0 77Q12 64 9 42"/>
+<path fill="#ff705d" d="M-20 1Q-55 13 -48 60L0 29L48 60Q55 13 20 1"/>
+<path fill="#f3fbff" d="M0 -77Q-47 -30 -21 44H21Q47 -30 0 -77"/>
+<path fill="#bddef1" d="M0 -77Q47 -30 21 44H5Q32 -17 0 -77"/>
+<path fill="#ff705d" d="M0 -77Q-17 -60 -23 -39H23Q17 -60 0 -77"/>
+<circle cy="-9" r="18" fill="#254169"/><circle cy="-9" r="13" fill="#65d6ed"/><circle cx="-4" cy="-14" r="5" fill="white"/>
+<path d="M-21 44H21" stroke="#648db8" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path fill="#ffd567" d="M90 29l5 14 14 5-14 5-5 14-5-14-14-5 14-5zm169 76 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+</svg>
+<nav aria-label="Ansicht"><button data-view="0">☷ <b>Liste</b></button><button data-view="1">🌍 <b>Globus</b></button><button data-view="2">⏳ <b>Zeitreise</b></button></nav>
+</div></header>
+<main></main>
+<footer><details><summary>Für Erwachsene · Quellen</summary>Der Globus zeigt ungefähre Geburtsorte und heutige Ländergrenzen. Frühe Jahreszahlen sind teils geschätzt. Die Bildergeschichten vereinfachen jeweils eine Idee. Viele Entdeckungen waren Teamarbeit. Grundlage ist <a href="ranking.md">diese Auswahl</a>. Karte von <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Die Porträts stammen aus Wikipedia. Urheber und Lizenzhinweise stehen auf den verlinkten Dateiseiten.Die verlinkten Aussprachen stammen von Wikimedia Commons. Die Aufnahmen wurden in MP3 umgewandelt, in der Lautstärke angepasst und bei vollständigen Namen mit der Erklärung verbunden. Für diese Tonfassungen gilt jeweils die angegebene Lizenz.<ol></ol></details></footer>
+<dialog aria-labelledby="person"><button id="close" aria-label="Schließen">×</button><article></article>
+<button id="listen"></button><audio></audio></dialog>
+<script src="data.js"></script>
+<script src="atlas/geo.js"></script>
+<script src="atlas/land.js"></script>
+<script src="atlas/places.js"></script>
+<script src="discoveries.js"></script>
+<script src="atlas/globe.js"></script>
+<script src="names.js"></script>
+<script src="app.js"></script>
+</html>
