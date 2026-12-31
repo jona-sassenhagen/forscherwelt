@@ -15,7 +15,7 @@ function table(){
  `<th aria-sort="${sort!==k?'none':dir===1?'ascending':'descending'}"><button data-sort="${k}">${label} ${sort!==k?'↕':dir===1?'↑':'↓'}</button></th>`).join('')}</tr></thead>
  <tbody>${list.map(p=>`<tr data-id="${p.i}"><td><button class="row">${portrait(p)}<span><strong>${p.name}</strong><small>${p.title}</small></span></button></td><td><span class="flag">${flag(p.c)}</span><span class="country">${country(p)}</span></td><td><span class="play">▶</span>${year(p)}</td></tr>`).join('')}</tbody></table>`
 }
-let shorten=false, focusYear=1870
+let shorten=true, focusYear=1870
 function timeline(){
  const list=[...people].sort((a,b)=>a.y-b.y)
  // Continuous year numbering for distances: 1 BC is immediately before AD 1.
@@ -151,4 +151,4 @@ function soundCredit(p){
  return ` · <a href="${source}">Aussprache</a> von ${item.author} (<a href="${item.license}">${item.license.includes('zero')?'CC0':(item.license.includes('by-sa')?'CC BY-SA ':'CC BY ')+item.license.split('/').at(-2)}</a>)`
 }
 $('ol').innerHTML=people.map(p=>`<li><a href="${p.url}">${p.name}</a> · <a href="https://en.wikipedia.org/wiki/File:${p.img}">Bildquelle</a>${soundCredit(p)}</li>`).join('')
-$('nav button').click()
+$('nav button[data-view="1"]').click()
